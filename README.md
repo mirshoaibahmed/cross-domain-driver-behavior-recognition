@@ -205,9 +205,9 @@ Dhaka, Bangladesh
 
 If you reference this research, please cite:
 
-Mir Shoaib Ahmed, Md. Tahmid Hasan, Samiul Alam Rafi, Syeda Asrafa Islam, Md. Abdullah-Al-Jubair, and M. F. Mridha. *Cross-Domain Driver Behavior Recognition: Evaluating Attention-Enhanced CNNs in Real-World Driving Environments.* ICCA 2026, Paper 689.
+## Citation
 
-Additional citation metadata is available in `CITATION.cff`.
+The official citation and BibTeX entry will be made available following publication in the ACM Digital Library.
 
 ## Acknowledgements
 
