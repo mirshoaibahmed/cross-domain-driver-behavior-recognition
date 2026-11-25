@@ -1,0 +1,4 @@
+model,statefarm_seed42_pct,mcdbid_seed42_pct,mcdbid_seed123_pct,mcdbid_seed293_pct
+EfficientNetB0,97.18,91.84,92.28,92.14
+MobileNetV3,97.38,91.47,91.56,90.82
+EfficientNetB0 + CBAM,98.25,92.18,92.70,92.63

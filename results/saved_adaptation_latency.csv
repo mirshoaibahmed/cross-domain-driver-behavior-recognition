@@ -1,0 +1,4 @@
+model,mcdbid_heldout_before_pct,mcdbid_heldout_after_pct,latency_ms,fps
+EfficientNetB0,92.34,91.68,9.40,106.36
+MobileNetV3,91.54,92.78,7.34,136.15
+EfficientNetB0 + CBAM,92.66,92.87,10.13,98.71

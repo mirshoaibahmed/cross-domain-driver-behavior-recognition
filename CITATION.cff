@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the associated paper. Bibliographic details are provisional."
+title: "Cross-Domain Driver Behavior Recognition: Evaluating Attention-Enhanced CNNs in Real-World Driving Environments"
+authors:
+  - name: "Mir Shoaib Ahmed"
+  - name: "Md. Tahmid Hasan"
+  - name: "Samiul Alam Rafi"
+  - name: "Syeda Asrafa Islam"
+  - name: "Md. Abdullah-Al-Jubair"
+  - name: "M. F. Mridha"
+type: software

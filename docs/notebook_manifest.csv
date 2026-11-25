@@ -1,0 +1,12 @@
+original_filename,repository_filename,role,cells,outputs_removed,image_outputs_removed,original_saved_errors_zero_based,original_sha256
+seed-42-rerun.ipynb,notebooks/01_statefarm_train_seed42.ipynb,Core training; fixed stratified file-level split,54,79,4,,e6cf1b257c58f3d03ddb3ab1a8d6e981aec1c1d73580d83489e70cb2d6adaef0
+notebook4e8c4cdfc8.ipynb,notebooks/02_mcdbid_evaluate_seed42.ipynb,Core zero-shot evaluation,17,24,0,,65a3373ed7ad2a3eb7e86ced3b7993d3cc13334eab928adf4e7ef80548af05c9
+seed-123-icca-dataset-model-revised.ipynb,notebooks/03_statefarm_train_seed123.ipynb,Core training; split implementation requires review,38,52,0,,66935581865cfb7500a48db5cb683dba17b58f0aff084ab16c895e83b2aa4d71
+bd-dataset-123-seed-revised.ipynb,notebooks/04_mcdbid_evaluate_seed123.ipynb,Core zero-shot evaluation,17,18,0,,0e1104540e7d05767fd06777b9e118dfec8fc567413acb393aa17474f8cf6a5c
+seed-293-statefarm-trained.ipynb,notebooks/05_statefarm_train_seed293.ipynb,Core training; split implementation requires review,36,51,0,,2a98d9b1cdff5164490c11ae797d17b82c28a95d735469fa2ebb9c427fe4018f
+seed-293-bd-dataset-test.ipynb,notebooks/06_mcdbid_evaluate_seed293.ipynb,Core zero-shot evaluation,17,16,0,,d298f0da66f635bf2833be9f5aadbc92d8eae73486775142d367be5dd9a68eae
+adaptation.ipynb,notebooks/07_mcdbid_error_analysis_and_adaptation.ipynb,Core FPR/FNR and target adaptation,25,34,0,,d35f53d0584cf434595ad0397338353ef977015a3914045bf133be488caa2e9b
+latency.ipynb,notebooks/08_inference_latency.ipynb,Core latency,14,13,0,,cdca119faa1e9849f5954a5b8454cf59e081506298e516c1fd9639ffa304b19d
+icca-statefarm-dataset-train (2).ipynb,archive/01_earlier_statefarm_training_and_gradcam.ipynb,Earlier experiments; State Farm Grad-CAM,63,77,11,,e04db5390dc8fe53a6b8367cfeb27aee341e3a1dba7c53ba9097961447246098
+bd-test-notebook (1).ipynb,archive/02_earlier_mcdbid_evaluation_and_gradcam.ipynb,"Earlier experiments; MCDBID Grad-CAM, final CBAM cell error",25,42,6,24: ValueError,9dbd528ef21eb0e4981e14ddc5c0506fc971920170740a06c2d91d47a6fdb5ee
+notebook0b3c00d10b (1).ipynb,archive/03_exploratory_subject_disjoint.ipynb,Incomplete subject-disjoint experiment; NameError,26,21,0,20: NameError,d41ca0de29a2c3e00b7fda4ef633223cc4054624286df6fd8b72157e69b945fb
