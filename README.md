@@ -203,10 +203,6 @@ Dhaka, Bangladesh
 
 ## Citation
 
-If you reference this research, please cite:
-
-## Citation
-
 The official citation and BibTeX entry will be made available following publication in the ACM Digital Library.
 
 ## Acknowledgements
