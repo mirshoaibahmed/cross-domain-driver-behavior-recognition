@@ -1,6 +1,18 @@
-# Draft: observed external imports; exact versions other than TensorFlow not verified.
+# Cross-Domain Driver Behavior Recognition
+# Python dependencies for the experimental notebooks
+
+# Deep Learning
 tensorflow==2.20.0
+
+# Numerical Computing and Data Processing
 numpy
 pandas
+
+# Machine Learning and Evaluation
 scikit-learn
+
+# Data Visualization
 matplotlib
+
+# Note: TensorFlow is pinned to the reported experimental version.
+# Other dependency versions have not been independently verified.
